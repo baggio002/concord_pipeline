@@ -2,4 +2,4 @@
 
 ### Usage
 
-Convert BQ table schema with JSON structure, use it for feeding LLM as a RAG.
+ETL data from cases dataset for analyst daily job risks and customer's behaviour.
